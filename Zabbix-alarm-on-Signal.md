@@ -2,9 +2,9 @@
 
 ## Overview
 
-how to Integrate Signal to Zabbix for notification. Signal-cli is a command line interface for Signal. for us It’s used to register a new signal account. 
+how to Integrate Signal to Zabbix for notification with Signal-cli which is a command line interface for Signal app. for us It’s used to register a new signal account in zabbix server.
 
-you can see more information on https://github.com/AsamK/signal-cli
+you can see more information about signal-cli on https://github.com/AsamK/signal-cli
 
 ## Step 1 – Prerequisites
 
