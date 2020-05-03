@@ -91,8 +91,8 @@ sanitize() {
         echo "$1" | sed -e 's,&,#,g'
 }
 
-# This is for shamsi date with Jcal if you can replace jdate with date 
-DATE_EXEC="$(+%Y.%m.%d % on %T")"
+# This is for shamsi date with Jcal you can replace jdate with date 
+DATE_EXEC="$(jdate "+%Y.%m.%d % on %T")"
 
 A=$(sanitize "$2")
 B=$(sanitize "$3")
